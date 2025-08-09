@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Categories</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Explore Our Internship Categories</h1>
+        <p class="subtitle">Select a field that matches your passion and skills.</p>
+    </header>
+    <section class="controls">
+        <button id="filter-tech" class="filter-btn">Tech</button>
+        <button id="filter-design" class="filter-btn">Design</button>
+        <button id="filter-all" class="filter-btn active">All</button>
+        <button id="toggle-view" class="toggle-btn"><i class="fas fa-th-large"></i> Grid/List</button>
+    </section>
+    <main>
+        <div id="categories" class="categories grid-view">
+            <!-- Cards will be injected by JS -->
+        </div>
+    </main>
+    <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>
